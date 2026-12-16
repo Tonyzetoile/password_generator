@@ -27,7 +27,7 @@ This project is a simple and customizable password generator, written in Python.
 
 ## Installation & Setup
 
-Download the ZIP folder on the GitHub web page. Extract the folder and run the one and only Python file, and you're good to go!
+Download the ZIP folder on the GitHub web page. Extract the folder and run the main.py Python file, and you're good to go!
 
 ## Author
 
