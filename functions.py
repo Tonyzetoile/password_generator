@@ -57,3 +57,6 @@ def def_nb(nb=-1):
         else:
             print("You need to answer Yes or No.")
             nb = -1
+
+if __name__ == "__main__":
+    print("You executed the wrong file. Launch the main.py file.")
